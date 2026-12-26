@@ -43,5 +43,4 @@ cd paper && pdflatex main.tex && pdflatex main.tex
 ```
 
 ## Disclosure
-Simulation code, analysis and drafting were carried out with the assistance of an AI model (Claude, Anthropic) under
-the author's direction. The author takes responsibility for the content.
+The author set the research question, directed the work, made the study's decisions and is solely responsible for the content. Anthropic's Claude was used under the author's direction as an assistive tool for simulation code, analysis and drafting. It is not an author.
